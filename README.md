@@ -1,53 +1,46 @@
-# E-Commerce Analytics Capstone Project
+# 📊 E-Commerce Analytics Capstone Project
 
-## Project Overview
+## Overview
 
-This project is an end-to-end E-Commerce Analytics solution built using SQL, Python, and Power BI. The goal is to analyze customer behavior, sales performance, payment trends, and regional performance to generate actionable business insights.
+This project is an end-to-end E-Commerce Analytics solution built using **SQL, Python, and Power BI**. The objective is to transform raw transactional data into actionable business insights through data cleaning, exploratory analysis, customer segmentation, and interactive dashboards.
 
-The project covers the complete analytics workflow:
+The project demonstrates the complete Data Analytics workflow from data extraction and transformation to visualization and business recommendations.
 
-* Data Collection
-* Data Cleaning
-* SQL Analysis
-* Exploratory Data Analysis (EDA)
-* Customer Segmentation (RFM)
-* Interactive Power BI Dashboards
-* Business Recommendations
+---
+
+## Business Problem
+
+E-commerce companies generate large amounts of transactional data daily. However, raw data alone does not provide meaningful insights for decision-making.
+
+This project aims to answer key business questions:
+
+* Which regions generate the highest revenue?
+* What are the most preferred payment methods?
+* Who are the most valuable customers?
+* Which customer segments require retention strategies?
+* How can business performance be monitored through dashboards?
 
 ---
 
 ## Tech Stack
 
-### Database
-
-* PostgreSQL
-* SQL
-
-### Data Analysis
-
-* Python
-* Pandas
-* NumPy
-
-### Visualization
-
-* Matplotlib
-* Power BI
-
-### Development Environment
-
-* Jupyter Notebook
-* VS Code
+| Category        | Tools                     |
+| --------------- | ------------------------- |
+| Database        | PostgreSQL                |
+| Querying        | SQL                       |
+| Data Analysis   | Python                    |
+| Libraries       | Pandas, NumPy, Matplotlib |
+| Visualization   | Power BI                  |
+| Environment     | Jupyter Notebook, VS Code |
+| Version Control | Git & GitHub              |
 
 ---
 
 ## Dataset
 
-Dataset Used:
+**Dataset:** Olist Brazilian E-Commerce Dataset
 
-Olist Brazilian E-Commerce Dataset
-
-The dataset contains information related to:
+The dataset includes:
 
 * Customers
 * Orders
@@ -56,49 +49,73 @@ The dataset contains information related to:
 * Sellers
 * Delivery Information
 
+Dataset Size:
+
+* 99K+ Customers
+* 99K+ Orders
+* 100K+ Transactions
+
+---
+
+## Project Architecture
+
+Raw Data
+↓
+SQL Data Warehouse
+↓
+Python Data Cleaning
+↓
+Exploratory Data Analysis
+↓
+RFM Customer Segmentation
+↓
+Power BI Dashboard
+↓
+Business Insights & Recommendations
+
 ---
 
 ## Project Workflow
 
-### Phase 1: SQL Data Warehouse & Analysis
+### Phase 1: SQL Analysis
 
-Tasks Performed:
+Tasks Completed:
 
-* Database creation
-* Table creation
-* Data import
-* Data validation
-* Business SQL queries
-* CTEs
+* Database Setup
+* Table Creation
+* Data Import
+* Data Validation
+* Joins
 * Views
+* CTEs
 * Window Functions
 
-### Key SQL Insights
+Business Analysis:
 
-* Total Revenue Analysis
-* Revenue by State
-* Revenue by Payment Type
-* Top Customers
+* Revenue Analysis
+* Customer Analysis
+* Payment Analysis
+* State Performance Analysis
 * Monthly Revenue Trends
 
 ---
 
 ### Phase 2: Python Analytics
 
-Tasks Performed:
+Tasks Completed:
 
 * Data Cleaning
-* Missing Value Analysis
-* Duplicate Handling
+* Missing Value Handling
+* Duplicate Checks
 * Feature Engineering
 * Exploratory Data Analysis
 
-### Key Insights
+Key Findings:
 
-* Revenue exceeded 16M
-* Credit Card was the most used payment method
-* São Paulo generated the highest revenue
-* Strong revenue concentration in a few states
+* Total Revenue exceeded 16 Million.
+* Credit Card was the dominant payment method.
+* São Paulo generated the highest revenue.
+* Revenue was concentrated in a few major states.
 
 ---
 
@@ -120,27 +137,28 @@ Customer Segments:
 
 Business Value:
 
-* Customer Retention Strategy
-* Targeted Marketing Campaigns
+* Customer Retention Planning
+* Personalized Marketing
 * Revenue Optimization
 
 ---
 
 ## Power BI Dashboards
 
-### 1. Executive Dashboard
+### Executive Dashboard
 
 Features:
 
 * Revenue KPIs
-* Orders KPIs
-* Customer KPIs
+* Total Orders
+* Total Customers
+* Average Order Value
 * Monthly Revenue Trend
 * Revenue by State
-* Payment Type Analysis
+* Payment Method Analysis
 * Order Status Analysis
 
-### 2. Customer Analytics Dashboard
+### Customer Analytics Dashboard
 
 Features:
 
@@ -150,7 +168,7 @@ Features:
 * Top Customers
 * Customer Value Analysis
 
-### 3. Regional Analysis Dashboard
+### Regional Analysis Dashboard
 
 Features:
 
@@ -162,30 +180,29 @@ Features:
 
 ---
 
-## Project Structure
+## Dashboard Screenshots
 
-```text
-Ecommerce-Analytics-Capstone/
-│
-├── data/
-├── sql/
-├── notebooks/
-├── dashboard/
-├── screenshots/
-├── report/
-├── requirements.txt
-└── README.md
-```
+### Executive Dashboard
+
+(Add Screenshot Here)
+
+### Customer Analytics Dashboard
+
+(Add Screenshot Here)
+
+### Regional Analysis Dashboard
+
+(Add Screenshot Here)
 
 ---
 
 ## Business Recommendations
 
-1. Focus marketing efforts on high-revenue states.
-2. Improve retention strategies for At Risk customers.
-3. Increase engagement among Recent Customers.
-4. Optimize campaigns around dominant payment methods.
-5. Expand operations in high-growth regions.
+* Focus marketing campaigns on high-performing regions.
+* Implement retention strategies for At Risk customers.
+* Reward Champions and Loyal Customers through loyalty programs.
+* Increase customer engagement among Recent Customers.
+* Optimize campaigns around preferred payment methods.
 
 ---
 
@@ -195,18 +212,52 @@ Ecommerce-Analytics-Capstone/
 * PostgreSQL
 * Python
 * Pandas
+* NumPy
 * Data Cleaning
-* Data Analysis
 * Exploratory Data Analysis
-* Customer Segmentation
+* Customer Segmentation (RFM)
 * Power BI
+* Data Visualization
 * Dashboard Design
 * Business Intelligence
 
 ---
 
+## Repository Structure
+
+```text
+Ecommerce-Analytics-Capstone/
+│
+├── data/
+├── notebooks/
+├── sql/
+├── powerbi/
+├── outputs/
+├── screenshots/
+├── requirements.txt
+└── README.md
+```
+
+---
+
+## Key Outcomes
+
+✔ Built an end-to-end analytics pipeline
+
+✔ Developed three interactive Power BI dashboards
+
+✔ Performed customer segmentation using RFM analysis
+
+✔ Generated actionable business recommendations
+
+✔ Demonstrated SQL, Python, and Power BI skills in a real-world business scenario
+
+---
+
 ## Author
 
-Asif Ali
+**Asif Ali**
 
-Aspiring Data Analyst | SQL | Python | Power BI
+Aspiring Data Analyst
+
+Skills: SQL | Python | Power BI | Excel | Data Visualization | EDA | Customer Segmentation
